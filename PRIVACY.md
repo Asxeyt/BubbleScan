@@ -41,7 +41,7 @@ The extension does not read any page until you click the extension icon in that 
 
 Some image servers only serve images to requests that come from their own site. When downloading an image, the extension therefore sends the page's domain (for example `https://www.example.com/`) as a "Referer" header, **only to that image's server**. Page addresses are not sent to the BubbleScan server during translation and are not stored.
 
-**Reporting a problem:** When you submit the "Report a problem" form, the page address shown in the form (which you can see and edit), the problem type, your description, the extension version and the target language are sent to our server. If you are signed in, the report is linked to your account. Reports are deleted after **180 days**.
+**Reporting a problem:** When you submit the "Report a problem" form, the page address shown in the form (which you can see and edit), the problem type, your description, the extension version and the target language are sent to our server. If you are signed in, the report is linked to your account. A copy, including your account email if you are signed in, is emailed to the developer so we can fix the problem and reply. Reports, including the emailed copies, are deleted after **180 days**.
 
 ## 4. Sign in with Google (optional)
 
