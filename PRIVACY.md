@@ -1,6 +1,6 @@
 # BubbleScan Privacy Policy
 
-**Effective date:** December 14, 2026
+**Effective date:** December 30, 2026
 
 BubbleScan is a free Chrome extension that translates the text in manga, manhwa and webtoon images into the language you choose. This policy explains what data the extension and the BubbleScan server process, and why.
 
@@ -8,8 +8,8 @@ BubbleScan is a free Chrome extension that translates the text in manga, manhwa 
 
 ## Summary
 
-- BubbleScan is currently **free**. No payments are taken and no payment details are requested.
-- Translation requires a free BubbleScan account. The account uses only your **email address**. You sign in with a code sent by email or with your Google account, and there is no password.
+- BubbleScan is currently **free**, with daily and weekly limits that protect the service from abuse. No payments are taken and no payment details are requested.
+- Translation requires a free BubbleScan account. The account uses only your **email address**. You sign in with your Google account, or with your email and a password you choose.
 - Images you choose to translate are processed to produce the translation. **We do not store your images** and do not log the pages you read.
 - There is **no** analytics, advertising or tracking, and we **never sell** your data.
 - You can delete your account at any time in Settings.
@@ -20,10 +20,11 @@ Our server stores only the following:
 
 | Data | Why | How long |
 | --- | --- | --- |
-| Email address | To identify your account and send sign-in codes | Until you delete your account |
-| Hashed sign-in codes | To verify the code you enter | Up to 1 day |
+| Email address | To identify your account and send verification codes | Until you delete your account |
+| Hashed password (only if you set one) | To let you sign in with email and password | Until you change it or delete your account |
+| Hashed verification codes | To confirm your email when you create an account or set a password | Up to 1 day |
 | Hashed session token | To keep you signed in | Up to 90 days, or until you sign out |
-| Daily translation count | To apply the daily free limit | 13 months |
+| Daily and monthly translation counts | To apply the usage limits and keep the service running smoothly | 13 months |
 | IP address at sign-up | To prevent abuse through fake accounts | 30 days |
 | Problem reports you submit (section 3) | To fix bugs | 180 days |
 
@@ -51,7 +52,7 @@ If you choose "Sign in with Google", Google's own account window opens. We recei
 The following is kept only in your browser's local storage (`chrome.storage.local`) and is not synced to other devices:
 
 - Your session token, stored so that web pages cannot read it
-- Your settings: target language, extension language, theme and appearance
+- Your settings: target language, extension language, theme, colors and appearance
 - The translation cache (text only, no images)
 - Whether the on-page panel is minimized
 - Sites you chose for automatic translation
@@ -73,7 +74,7 @@ We do not sell, rent or trade your data, and we do not share it for advertising.
 
 ## 8. Your rights and deleting your data
 
-- **Delete your account:** Settings → "Delete my account" permanently deletes your account, usage history and sessions.
+- **Delete your account:** Settings → "Delete my account" permanently deletes your account, password, usage history and sessions.
 - **Other requests:** To request access to, correction of or deletion of your data, or to object to its processing, email AsxeytTelos@gmail.com. We reply within 30 days.
 - **Local data:** Settings → "Clear translation cache" removes the local cache. Uninstalling the extension removes all local data.
 
@@ -83,7 +84,7 @@ BubbleScan's use of information complies with the Chrome Web Store User Data Pol
 
 ## 10. Security
 
-All connections to the server use HTTPS. Sign-in codes and session tokens are stored in our database only as hashes, never in readable form. No secret keys are included in the extension.
+All connections to the server use HTTPS. Passwords, verification codes and session tokens are stored in our database only as hashes, never in readable form. No secret keys are included in the extension.
 
 ## 11. Children
 
