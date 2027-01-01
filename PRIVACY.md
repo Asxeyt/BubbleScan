@@ -1,6 +1,6 @@
 # BubbleScan Privacy Policy
 
-**Effective date:** December 30, 2026
+**Effective date:** January 2, 2027
 
 BubbleScan is a free Chrome extension that translates the text in manga, manhwa and webtoon images into the language you choose. This policy explains what data the extension and the BubbleScan server process, and why.
 
@@ -8,7 +8,7 @@ BubbleScan is a free Chrome extension that translates the text in manga, manhwa 
 
 ## Summary
 
-- BubbleScan is currently **free**, with daily and weekly limits that protect the service from abuse. No payments are taken and no payment details are requested.
+- BubbleScan is currently **free**, with a daily limit that protects the service from abuse. No payments are taken and no payment details are requested.
 - Translation requires a free BubbleScan account. The account uses only your **email address**. You sign in with your Google account, or with your email and a password you choose.
 - Images you choose to translate are processed to produce the translation. **We do not store your images** and do not log the pages you read.
 - There is **no** analytics, advertising or tracking, and we **never sell** your data.
@@ -26,6 +26,7 @@ Our server stores only the following:
 | Hashed session token | To keep you signed in | Up to 90 days, or until you sign out |
 | Daily and monthly translation counts | To apply the usage limits and keep the service running smoothly | 13 months |
 | IP address at sign-up | To prevent abuse through fake accounts | 30 days |
+| Hashed device ID (a random ID the extension creates when installed) and hashed IP address, with a daily count | To share the free daily limit between accounts on the same device or connection, so it can't be bypassed with extra accounts | Up to 2 days |
 | Problem reports you submit (section 3) | To fix bugs | 180 days |
 
 ## 2. Images and translation
@@ -52,6 +53,7 @@ If you choose "Sign in with Google", Google's own account window opens. We recei
 The following is kept only in your browser's local storage (`chrome.storage.local`) and is not synced to other devices:
 
 - Your session token, stored so that web pages cannot read it
+- A random device ID, used only to count the free daily limit (section 1)
 - Your settings: target language, extension language, theme, colors and appearance
 - The translation cache (text only, no images)
 - Whether the on-page panel is minimized
